@@ -9,7 +9,7 @@
       content="Colombia's Constitutional Court ruled on AI tool use in courts in 2024. This is what the ruling says, what the official framework requires, and what a national survey of 3,152 judiciary staff found." />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self'; connect-src 'self' ws:; base-uri 'self'; form-action 'none';" />
+      content="default-src 'none'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self'; img-src 'self'; connect-src 'self' https://va.vercel-analytics.com ws:; base-uri 'self'; form-action 'none';" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -940,6 +940,12 @@
       <button id="nextBtn" aria-label="Next slide">→</button>
     </div>
 
+    <script>
+      window.va = window.va || function () { 
+        (window.vaq = window.vaq || []).push(arguments); 
+      };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
     <script src="slides.js"></script>
   </body>
 </html>
